@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="AtomicChai - Tailwind-style utilities, but runtime. No build step, no config. Just include a script and style instantly."
+        />
+        <title>AtomicChai</title>
+    </head>
+
+    <body class="chai-bg-[#101010] chai-text-[#f0f0f0]">
+        <main class="chai-px-5">
+            <section
+                class="chai-max-w-150 chai-mx-auto chai-h-dvh chai-flex chai-flex-col chai-justify-center chai-items-center chai-gap-20 chai-text-center"
+            >
+                <div
+                    class="chai-flex chai-flex-col chai-gap-5 chai-items-center"
+                >
+                    <p
+                        class="chai-bg-[#7e2a0c22] chai-text-orange-500 chai-px-5 chai-py-1 chai-rounded-3xl chai-border chai-border-orange-500"
+                    >
+                        Tailwind, but runtime.
+                    </p>
+
+                    <h1 class="chai-text-6xl chai-font-bold">
+                        Atomic<span class="chai-text-orange-500">Chai</span>
+                    </h1>
+
+                    <p>
+                        A lightweight runtime CSS engine that applies utility
+                        classes directly in the browser. No build tools. No
+                        setup. Just drop a script and start styling.
+                    </p>
+
+                    <br />
+
+                    <p>
+                        This page is entirely styled with
+                        <span class="chai-text-orange-500">Atomic Chai.</span>
+                    </p>
+                </div>
+
+                <div class="chai-flex chai-gap-10 chai-text-lg">
+                    <a
+                        href="https://github.com/sameerbhagtani/atomic-chai"
+                        class="chai-flex chai-items-center chai-gap-3 chai-bg-orange-500 chai-px-7 chai-py-3 chai-rounded-2xl chai-text-black"
+                    >
+                        <img src="./assets/github.svg" class="chai-w-7" />
+                        GitHub
+                    </a>
+
+                    <a
+                        href="https://npmjs.com/package/atomic-chai"
+                        class="chai-flex chai-items-center chai-gap-3 chai-bg-orange-500 chai-px-7 chai-py-3 chai-rounded-2xl chai-text-black"
+                    >
+                        <img src="./assets/npm.svg" class="chai-w-10" />
+                        NPM
+                    </a>
+                </div>
+            </section>
+
+            <section
+                class="chai-max-w-150 chai-mx-auto chai-my-20 chai-flex chai-flex-col chai-gap-12"
+            >
+                <div
+                    class="chai-text-center chai-flex chai-flex-col chai-gap-4"
+                >
+                    <h2 class="chai-text-4xl chai-font-bold">Usage</h2>
+
+                    <p
+                        class="chai-text-gray-400 chai-text-sm chai-max-w-100 chai-mx-auto"
+                    >
+                        Start using Atomic Chai instantly. No build step, no
+                        config. Just write classes and go.
+                    </p>
+                </div>
+
+                <div
+                    class="chai-flex chai-flex-col chai-gap-4 chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a]"
+                >
+                    <h3
+                        class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                    >
+                        Install via npm
+                    </h3>
+
+                    <p class="chai-text-gray-400 chai-text-sm">
+                        Use it in React, Vite, or any modern JavaScript setup.
+                    </p>
+
+                    <div class="chai-flex chai-flex-col chai-gap-2">
+                        <code
+                            class="chai-bg-black chai-p-4 chai-rounded-lg chai-w-full chai-inline-block chai-overflow-auto"
+                        >
+                            npm install atomic-chai
+                        </code>
+
+                        <code
+                            class="chai-bg-black chai-p-4 chai-rounded-lg chai-w-full chai-inline-block chai-overflow-auto"
+                        >
+                            import initAtomicChai from "atomic-chai";
+                        </code>
+                    </div>
+                </div>
+
+                <div
+                    class="chai-flex chai-flex-col chai-gap-4 chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a]"
+                >
+                    <h3
+                        class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                    >
+                        Include via CDN
+                    </h3>
+
+                    <p class="chai-text-gray-400 chai-text-sm">
+                        Perfect for static HTML. Just include the script and
+                        start styling.
+                    </p>
+
+                    <code
+                        class="chai-bg-black chai-p-4 chai-rounded-lg chai-text-sm chai-overflow-auto chai-inline-block"
+                    >
+                        &lt;script
+                        src="https://unpkg.com/atomic-chai"&gt;&lt;/script&gt;
+                    </code>
+                </div>
+            </section>
+
+            <section
+                class="chai-max-w-150 chai-mx-auto chai-my-20 chai-flex chai-flex-col chai-gap-12"
+            >
+                <div
+                    class="chai-text-center chai-flex chai-flex-col chai-gap-4"
+                >
+                    <h2 class="chai-text-4xl chai-font-bold">Features</h2>
+
+                    <p
+                        class="chai-text-gray-400 chai-text-sm chai-max-w-100 chai-mx-auto"
+                    >
+                        AtomicChai is designed to be simple, powerful, and fully
+                        runtime.
+                    </p>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-6">
+                    <div
+                        class="chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a] chai-flex chai-flex-col chai-gap-2"
+                    >
+                        <h3
+                            class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                        >
+                            Resets CSS by Default
+                        </h3>
+                        <p class="chai-text-gray-400 chai-text-sm">
+                            AtomicChai includes a minimal reset so you start
+                            with a consistent base across browsers.
+                        </p>
+                    </div>
+
+                    <div
+                        class="chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a] chai-flex chai-flex-col chai-gap-2"
+                    >
+                        <h3
+                            class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                        >
+                            Dynamic Utilities & Color Palette
+                        </h3>
+                        <p class="chai-text-gray-400 chai-text-sm">
+                            Generate styles on the fly with dynamic values and a
+                            built-in color system inspired by modern utility
+                            frameworks.
+                        </p>
+                    </div>
+
+                    <div
+                        class="chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a] chai-flex chai-flex-col chai-gap-2"
+                    >
+                        <h3
+                            class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                        >
+                            Reactive via MutationObserver
+                        </h3>
+                        <p class="chai-text-gray-400 chai-text-sm">
+                            Automatically detects DOM changes and applies styles
+                            instantly using MutationObserver.
+                        </p>
+                    </div>
+
+                    <div
+                        class="chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a] chai-flex chai-flex-col chai-gap-2"
+                    >
+                        <h3
+                            class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                        >
+                            Works with Vanilla JS & React
+                        </h3>
+                        <p class="chai-text-gray-400 chai-text-sm">
+                            Use it in plain HTML or modern frameworks like React
+                            without any extra configuration.
+                        </p>
+                    </div>
+
+                    <div
+                        class="chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a] chai-flex chai-flex-col chai-gap-2"
+                    >
+                        <h3
+                            class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                        >
+                            Extend with AtomicChai.addClass()
+                        </h3>
+                        <p class="chai-text-gray-400 chai-text-sm">
+                            Add your own custom utilities at runtime using the
+                            AtomicChai.addClass() API.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="chai-max-w-150 chai-mx-auto chai-my-20 chai-flex chai-flex-col chai-gap-16"
+            >
+                <div
+                    class="chai-text-center chai-flex chai-flex-col chai-gap-4"
+                >
+                    <h2 class="chai-text-4xl chai-font-bold">Utilities</h2>
+                    <p
+                        class="chai-text-gray-400 chai-text-sm chai-max-w-100 chai-mx-auto"
+                    >
+                        Complete reference of Atomic Chai utilities (static +
+                        dynamic).
+                    </p>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Spacing
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+
+                        <div class="chai-p-3">chai-p-{val}</div>
+                        <div class="chai-p-3">padding: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-px-{val}</div>
+                        <div class="chai-p-3">
+                            padding-left/right: {val * 4}px
+                        </div>
+
+                        <div class="chai-p-3">chai-py-{val}</div>
+                        <div class="chai-p-3">
+                            padding-top/bottom: {val * 4}px
+                        </div>
+
+                        <div class="chai-p-3">chai-pt/pr/pb/pl-{val}</div>
+                        <div class="chai-p-3">directional padding</div>
+
+                        <div class="chai-p-3">chai-m-{val}</div>
+                        <div class="chai-p-3">margin: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-mx/my-{val}</div>
+                        <div class="chai-p-3">axis margin</div>
+
+                        <div class="chai-p-3">chai-mt/mr/mb/ml-{val}</div>
+                        <div class="chai-p-3">directional margin</div>
+
+                        <div class="chai-p-3">chai-mx-auto</div>
+                        <div class="chai-p-3">center horizontally</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Sizing
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+
+                        <div class="chai-p-3">chai-w/h-{val}</div>
+                        <div class="chai-p-3">{val * 4}px</div>
+
+                        <div class="chai-p-3">chai-w/h-[value]</div>
+                        <div class="chai-p-3">custom value</div>
+
+                        <div class="chai-p-3">chai-min/max-w/h-{val}</div>
+                        <div class="chai-p-3">scaled size</div>
+
+                        <div class="chai-p-3">chai-min/max-w/h-[value]</div>
+                        <div class="chai-p-3">custom size</div>
+
+                        <div class="chai-p-3">chai-w-full / chai-h-full</div>
+                        <div class="chai-p-3">100%</div>
+
+                        <div class="chai-p-3">
+                            chai-w-screen / chai-h-screen
+                        </div>
+                        <div class="chai-p-3">viewport</div>
+
+                        <div class="chai-p-3">chai-w-dvw / chai-h-dvh</div>
+                        <div class="chai-p-3">dynamic viewport</div>
+
+                        <div class="chai-p-3">chai-w-svw / chai-h-svh</div>
+                        <div class="chai-p-3">small viewport</div>
+
+                        <div class="chai-p-3">chai-w-lvw / chai-h-lvh</div>
+                        <div class="chai-p-3">large viewport</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Typography
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+
+                        <div class="chai-p-3">chai-text-{size}</div>
+                        <div class="chai-p-3">font-size scale (xs -> 9xl)</div>
+
+                        <div class="chai-p-3">chai-text-left/center/right</div>
+                        <div class="chai-p-3">text-align</div>
+
+                        <div class="chai-p-3">chai-font-{weight}</div>
+                        <div class="chai-p-3">100 -> 900</div>
+
+                        <div class="chai-p-3">chai-uppercase/lowercase</div>
+                        <div class="chai-p-3">text-transform</div>
+
+                        <div class="chai-p-3">
+                            chai-underline / line-through
+                        </div>
+                        <div class="chai-p-3">text-decoration</div>
+
+                        <div class="chai-p-3">chai-text-[value]</div>
+                        <div class="chai-p-3">color OR font-size</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Colors
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+
+                        <div class="chai-p-3">chai-text-{color}-{shade}</div>
+                        <div class="chai-p-3">text color</div>
+
+                        <div class="chai-p-3">chai-bg-{color}-{shade}</div>
+                        <div class="chai-p-3">background</div>
+
+                        <div class="chai-p-3">chai-text-black / white</div>
+                        <div class="chai-p-3">preset colors</div>
+
+                        <div class="chai-p-3">chai-bg-black / white</div>
+                        <div class="chai-p-3">preset bg</div>
+
+                        <div class="chai-p-3">chai-bg-[value]</div>
+                        <div class="chai-p-3">custom bg</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Layout & Flex/Grid
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+
+                        <div class="chai-p-3">chai-flex / grid</div>
+                        <div class="chai-p-3">display</div>
+
+                        <div class="chai-p-3">chai-flex-row/col</div>
+                        <div class="chai-p-3">direction</div>
+
+                        <div class="chai-p-3">chai-flex-wrap</div>
+                        <div class="chai-p-3">wrapping</div>
+
+                        <div class="chai-p-3">chai-items-*</div>
+                        <div class="chai-p-3">align-items</div>
+
+                        <div class="chai-p-3">chai-justify-*</div>
+                        <div class="chai-p-3">justify-content</div>
+
+                        <div class="chai-p-3">chai-gap-{val}</div>
+                        <div class="chai-p-3">gap: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-grid-cols-{val}</div>
+                        <div class="chai-p-3">grid columns</div>
+
+                        <div class="chai-p-3">chai-grid-rows-{val}</div>
+                        <div class="chai-p-3">grid rows</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Borders
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+
+                        <div class="chai-p-3">
+                            chai-border / chai-border-{val}
+                        </div>
+                        <div class="chai-p-3">border width</div>
+
+                        <div class="chai-p-3">chai-border-{color}-{shade}</div>
+                        <div class="chai-p-3">border color</div>
+
+                        <div class="chai-p-3">chai-border-[value]</div>
+                        <div class="chai-p-3">custom border</div>
+
+                        <div class="chai-p-3">chai-border-solid/dashed</div>
+                        <div class="chai-p-3">border style</div>
+
+                        <div class="chai-p-3">chai-rounded-*</div>
+                        <div class="chai-p-3">radius</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Position
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+
+                        <div class="chai-p-3">chai-relative/absolute/fixed</div>
+                        <div class="chai-p-3">position</div>
+
+                        <div class="chai-p-3">
+                            chai-top/right/bottom/left-{val}
+                        </div>
+                        <div class="chai-p-3">{val * 4}px</div>
+
+                        <div class="chai-p-3">chai-top/right/...-[value]</div>
+                        <div class="chai-p-3">custom position</div>
+
+                        <div class="chai-p-3">chai-z-{val}</div>
+                        <div class="chai-p-3">z-index</div>
+
+                        <div class="chai-p-3">chai-z-[value]</div>
+                        <div class="chai-p-3">custom z</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Misc
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+
+                        <div class="chai-p-3">chai-overflow-*</div>
+                        <div class="chai-p-3">overflow control</div>
+
+                        <div class="chai-p-3">chai-object-cover/contain</div>
+                        <div class="chai-p-3">object-fit</div>
+
+                        <div class="chai-p-3">chai-whitespace-nowrap</div>
+                        <div class="chai-p-3">white-space</div>
+
+                        <div class="chai-p-3">chai-truncate</div>
+                        <div class="chai-p-3">ellipsis</div>
+
+                        <div class="chai-p-3">chai-box-border/content</div>
+                        <div class="chai-p-3">box-sizing</div>
+
+                        <div class="chai-p-3">chai-opacity-{val}</div>
+                        <div class="chai-p-3">opacity</div>
+
+                        <div class="chai-p-3">chai-cursor-*</div>
+                        <div class="chai-p-3">cursor</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer
+            class="chai-max-w-150 chai-mx-auto chai-my-20 chai-flex chai-flex-col chai-items-center chai-gap-3 chai-text-center chai-text-sm chai-text-gray-400"
+        >
+            <div class="chai-w-full chai-h-[1px] chai-bg-[#2a2a2a]"></div>
+
+            <p>
+                Built with ☕ by
+                <span class="chai-text-orange-500 chai-font-medium">
+                    Sameer Bhagtani
+                </span>
+            </p>
+
+            <p class="chai-text-xs chai-opacity-50">
+                AtomicChai - Runtime CSS, no build step.
+            </p>
+        </footer>
+
+        <script src="https://unpkg.com/atomic-chai"></script>
+    </body>
+</html>
