@@ -244,7 +244,7 @@
                         class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
                     >
                         <div class="chai-p-3 chai-font-semibold">Class</div>
-                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
 
                         <div class="chai-p-3">chai-p-{val}</div>
                         <div class="chai-p-3">padding: {val * 4}px</div>
@@ -259,20 +259,45 @@
                             padding-top/bottom: {val * 4}px
                         </div>
 
-                        <div class="chai-p-3">chai-pt/pr/pb/pl-{val}</div>
-                        <div class="chai-p-3">directional padding</div>
+                        <div class="chai-p-3">chai-pt-{val}</div>
+                        <div class="chai-p-3">padding-top: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-pr-{val}</div>
+                        <div class="chai-p-3">padding-right: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-pb-{val}</div>
+                        <div class="chai-p-3">padding-bottom: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-pl-{val}</div>
+                        <div class="chai-p-3">padding-left: {val * 4}px</div>
 
                         <div class="chai-p-3">chai-m-{val}</div>
                         <div class="chai-p-3">margin: {val * 4}px</div>
 
-                        <div class="chai-p-3">chai-mx/my-{val}</div>
-                        <div class="chai-p-3">axis margin</div>
+                        <div class="chai-p-3">chai-mx-{val}</div>
+                        <div class="chai-p-3">
+                            margin-left/right: {val * 4}px
+                        </div>
 
-                        <div class="chai-p-3">chai-mt/mr/mb/ml-{val}</div>
-                        <div class="chai-p-3">directional margin</div>
+                        <div class="chai-p-3">chai-my-{val}</div>
+                        <div class="chai-p-3">
+                            margin-top/bottom: {val * 4}px
+                        </div>
+
+                        <div class="chai-p-3">chai-mt-{val}</div>
+                        <div class="chai-p-3">margin-top: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-mr-{val}</div>
+                        <div class="chai-p-3">margin-right: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-mb-{val}</div>
+                        <div class="chai-p-3">margin-bottom: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-ml-{val}</div>
+                        <div class="chai-p-3">margin-left: {val * 4}px</div>
 
                         <div class="chai-p-3">chai-mx-auto</div>
-                        <div class="chai-p-3">center horizontally</div>
+                        <div class="chai-p-3">margin-left/right: auto</div>
                     </div>
                 </div>
 
@@ -287,71 +312,73 @@
                         class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
                     >
                         <div class="chai-p-3 chai-font-semibold">Class</div>
-                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
 
-                        <div class="chai-p-3">chai-w/h-{val}</div>
-                        <div class="chai-p-3">{val * 4}px</div>
+                        <div class="chai-p-3">chai-w-{val}</div>
+                        <div class="chai-p-3">width: {val * 4}px</div>
 
-                        <div class="chai-p-3">chai-w/h-[value]</div>
-                        <div class="chai-p-3">custom value</div>
+                        <div class="chai-p-3">chai-w-[value]</div>
+                        <div class="chai-p-3">width: value</div>
 
-                        <div class="chai-p-3">chai-min/max-w/h-{val}</div>
-                        <div class="chai-p-3">scaled size</div>
+                        <div class="chai-p-3">chai-h-{val}</div>
+                        <div class="chai-p-3">height: {val * 4}px</div>
 
-                        <div class="chai-p-3">chai-min/max-w/h-[value]</div>
-                        <div class="chai-p-3">custom size</div>
+                        <div class="chai-p-3">chai-h-[value]</div>
+                        <div class="chai-p-3">height: value</div>
 
-                        <div class="chai-p-3">chai-w-full / chai-h-full</div>
-                        <div class="chai-p-3">100%</div>
+                        <div class="chai-p-3">chai-max-w-{val}</div>
+                        <div class="chai-p-3">max-width: {val * 4}px</div>
 
-                        <div class="chai-p-3">
-                            chai-w-screen / chai-h-screen
-                        </div>
-                        <div class="chai-p-3">viewport</div>
+                        <div class="chai-p-3">chai-max-w-[value]</div>
+                        <div class="chai-p-3">max-width: value</div>
 
-                        <div class="chai-p-3">chai-w-dvw / chai-h-dvh</div>
-                        <div class="chai-p-3">dynamic viewport</div>
+                        <div class="chai-p-3">chai-max-h-{val}</div>
+                        <div class="chai-p-3">max-height: {val * 4}px</div>
 
-                        <div class="chai-p-3">chai-w-svw / chai-h-svh</div>
-                        <div class="chai-p-3">small viewport</div>
+                        <div class="chai-p-3">chai-max-h-[value]</div>
+                        <div class="chai-p-3">max-height: value</div>
 
-                        <div class="chai-p-3">chai-w-lvw / chai-h-lvh</div>
-                        <div class="chai-p-3">large viewport</div>
-                    </div>
-                </div>
+                        <div class="chai-p-3">chai-min-w-{val}</div>
+                        <div class="chai-p-3">min-width: {val * 4}px</div>
 
-                <div class="chai-flex chai-flex-col chai-gap-4">
-                    <h3
-                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
-                    >
-                        Typography
-                    </h3>
+                        <div class="chai-p-3">chai-min-w-[value]</div>
+                        <div class="chai-p-3">min-width: value</div>
 
-                    <div
-                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
-                    >
-                        <div class="chai-p-3 chai-font-semibold">Class</div>
-                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+                        <div class="chai-p-3">chai-min-h-{val}</div>
+                        <div class="chai-p-3">min-height: {val * 4}px</div>
 
-                        <div class="chai-p-3">chai-text-{size}</div>
-                        <div class="chai-p-3">font-size scale (xs -> 9xl)</div>
+                        <div class="chai-p-3">chai-min-h-[value]</div>
+                        <div class="chai-p-3">min-height: value</div>
 
-                        <div class="chai-p-3">chai-text-left/center/right</div>
-                        <div class="chai-p-3">text-align</div>
+                        <div class="chai-p-3">chai-w-full</div>
+                        <div class="chai-p-3">width: 100%</div>
 
-                        <div class="chai-p-3">chai-font-{weight}</div>
-                        <div class="chai-p-3">100 -> 900</div>
+                        <div class="chai-p-3">chai-h-full</div>
+                        <div class="chai-p-3">height: 100%</div>
 
-                        <div class="chai-p-3">chai-uppercase/lowercase</div>
-                        <div class="chai-p-3">text-transform</div>
+                        <div class="chai-p-3">chai-w-screen</div>
+                        <div class="chai-p-3">width: 100vw</div>
 
-                        <div class="chai-p-3">
-                            chai-underline / line-through
-                        </div>
-                        <div class="chai-p-3">text-decoration</div>
+                        <div class="chai-p-3">chai-h-screen</div>
+                        <div class="chai-p-3">height: 100vh</div>
 
-                        <div class="chai-p-3">chai-text-[value]</div>
-                        <div class="chai-p-3">color OR font-size</div>
+                        <div class="chai-p-3">chai-w-dvw</div>
+                        <div class="chai-p-3">width: 100dvw</div>
+
+                        <div class="chai-p-3">chai-h-dvh</div>
+                        <div class="chai-p-3">height: 100dvh</div>
+
+                        <div class="chai-p-3">chai-w-svw</div>
+                        <div class="chai-p-3">width: 100svw</div>
+
+                        <div class="chai-p-3">chai-h-svh</div>
+                        <div class="chai-p-3">height: 100svh</div>
+
+                        <div class="chai-p-3">chai-w-lvw</div>
+                        <div class="chai-p-3">width: 100lvw</div>
+
+                        <div class="chai-p-3">chai-h-lvh</div>
+                        <div class="chai-p-3">height: 100lvh</div>
                     </div>
                 </div>
 
@@ -366,22 +393,29 @@
                         class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
                     >
                         <div class="chai-p-3 chai-font-semibold">Class</div>
-                        <div class="chai-p-3 chai-font-semibold">CSS</div>
-
-                        <div class="chai-p-3">chai-text-{color}-{shade}</div>
-                        <div class="chai-p-3">text color</div>
-
-                        <div class="chai-p-3">chai-bg-{color}-{shade}</div>
-                        <div class="chai-p-3">background</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
 
                         <div class="chai-p-3">chai-text-black / white</div>
-                        <div class="chai-p-3">preset colors</div>
+                        <div class="chai-p-3">color: #000 / #fff</div>
 
                         <div class="chai-p-3">chai-bg-black / white</div>
-                        <div class="chai-p-3">preset bg</div>
+                        <div class="chai-p-3">
+                            background-color: #000 / #fff
+                        </div>
+
+                        <div class="chai-p-3">chai-text-{color}-{shade}</div>
+                        <div class="chai-p-3">color from palette</div>
+
+                        <div class="chai-p-3">chai-bg-{color}-{shade}</div>
+                        <div class="chai-p-3">
+                            background-color from palette
+                        </div>
+
+                        <div class="chai-p-3">chai-text-[color]</div>
+                        <div class="chai-p-3">dynamic color</div>
 
                         <div class="chai-p-3">chai-bg-[value]</div>
-                        <div class="chai-p-3">custom bg</div>
+                        <div class="chai-p-3">dynamic background-color</div>
                     </div>
                 </div>
 
@@ -389,70 +423,399 @@
                     <h3
                         class="chai-text-xl chai-font-semibold chai-text-orange-500"
                     >
-                        Layout & Flex/Grid
+                        Typography
                     </h3>
 
                     <div
                         class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
                     >
                         <div class="chai-p-3 chai-font-semibold">Class</div>
-                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
 
-                        <div class="chai-p-3">chai-flex / grid</div>
-                        <div class="chai-p-3">display</div>
+                        <div class="chai-p-3">chai-text-[size]</div>
+                        <div class="chai-p-3">dynamic font-size</div>
 
-                        <div class="chai-p-3">chai-flex-row/col</div>
-                        <div class="chai-p-3">direction</div>
+                        <div class="chai-p-3">chai-text-xs</div>
+                        <div class="chai-p-3">font-size: 12px</div>
+
+                        <div class="chai-p-3">chai-text-sm</div>
+                        <div class="chai-p-3">font-size: 14px</div>
+
+                        <div class="chai-p-3">chai-text-base</div>
+                        <div class="chai-p-3">font-size: 16px</div>
+
+                        <div class="chai-p-3">chai-text-lg</div>
+                        <div class="chai-p-3">font-size: 18px</div>
+
+                        <div class="chai-p-3">chai-text-xl</div>
+                        <div class="chai-p-3">font-size: 20px</div>
+
+                        <div class="chai-p-3">chai-text-2xl</div>
+                        <div class="chai-p-3">font-size: 24px</div>
+
+                        <div class="chai-p-3">chai-text-3xl</div>
+                        <div class="chai-p-3">font-size: 30px</div>
+
+                        <div class="chai-p-3">chai-text-4xl</div>
+                        <div class="chai-p-3">font-size: 36px</div>
+
+                        <div class="chai-p-3">chai-text-5xl</div>
+                        <div class="chai-p-3">font-size: 48px</div>
+
+                        <div class="chai-p-3">chai-text-6xl</div>
+                        <div class="chai-p-3">font-size: 60px</div>
+
+                        <div class="chai-p-3">chai-text-7xl</div>
+                        <div class="chai-p-3">font-size: 72px</div>
+
+                        <div class="chai-p-3">chai-text-8xl</div>
+                        <div class="chai-p-3">font-size: 96px</div>
+
+                        <div class="chai-p-3">chai-text-9xl</div>
+                        <div class="chai-p-3">font-size: 128px</div>
+
+                        <div class="chai-p-3">chai-text-left</div>
+                        <div class="chai-p-3">text-align: left</div>
+
+                        <div class="chai-p-3">chai-text-center</div>
+                        <div class="chai-p-3">text-align: center</div>
+
+                        <div class="chai-p-3">chai-text-right</div>
+                        <div class="chai-p-3">text-align: right</div>
+
+                        <div class="chai-p-3">chai-text-justify</div>
+                        <div class="chai-p-3">text-align: justify</div>
+
+                        <div class="chai-p-3">chai-text-start</div>
+                        <div class="chai-p-3">text-align: start</div>
+
+                        <div class="chai-p-3">chai-text-end</div>
+                        <div class="chai-p-3">text-align: end</div>
+
+                        <div class="chai-p-3">chai-font-[val]</div>
+                        <div class="chai-p-3">dynamic font-weight</div>
+
+                        <div class="chai-p-3">chai-font-thin</div>
+                        <div class="chai-p-3">font-weight: 100</div>
+
+                        <div class="chai-p-3">chai-font-extralight</div>
+                        <div class="chai-p-3">font-weight: 200</div>
+
+                        <div class="chai-p-3">chai-font-light</div>
+                        <div class="chai-p-3">font-weight: 300</div>
+
+                        <div class="chai-p-3">chai-font-normal</div>
+                        <div class="chai-p-3">font-weight: 400</div>
+
+                        <div class="chai-p-3">chai-font-medium</div>
+                        <div class="chai-p-3">font-weight: 500</div>
+
+                        <div class="chai-p-3">chai-font-semibold</div>
+                        <div class="chai-p-3">font-weight: 600</div>
+
+                        <div class="chai-p-3">chai-font-bold</div>
+                        <div class="chai-p-3">font-weight: 700</div>
+
+                        <div class="chai-p-3">chai-font-extrabold</div>
+                        <div class="chai-p-3">font-weight: 800</div>
+
+                        <div class="chai-p-3">chai-font-black</div>
+                        <div class="chai-p-3">font-weight: 900</div>
+
+                        <div class="chai-p-3">chai-uppercase</div>
+                        <div class="chai-p-3">text-transform: uppercase</div>
+
+                        <div class="chai-p-3">chai-lowercase</div>
+                        <div class="chai-p-3">text-transform: lowercase</div>
+
+                        <div class="chai-p-3">chai-capitalize</div>
+                        <div class="chai-p-3">text-transform: capitalize</div>
+
+                        <div class="chai-p-3">chai-normal-case</div>
+                        <div class="chai-p-3">text-transform: none</div>
+
+                        <div class="chai-p-3">chai-underline</div>
+                        <div class="chai-p-3">text-decoration: underline</div>
+
+                        <div class="chai-p-3">chai-overline</div>
+                        <div class="chai-p-3">text-decoration: overline</div>
+
+                        <div class="chai-p-3">chai-line-through</div>
+                        <div class="chai-p-3">
+                            text-decoration: line-through
+                        </div>
+
+                        <div class="chai-p-3">chai-no-underline</div>
+                        <div class="chai-p-3">text-decoration: none</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Border
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
+
+                        <div class="chai-p-3">chai-border-{val}</div>
+                        <div class="chai-p-3">border-width: {val}px</div>
+
+                        <div class="chai-p-3">chai-border-{color}-{shade}</div>
+                        <div class="chai-p-3">border-color</div>
+
+                        <div class="chai-p-3">chai-border-[value]</div>
+                        <div class="chai-p-3">border-color</div>
+
+                        <div class="chai-p-3">chai-border</div>
+                        <div class="chai-p-3">border-width: 1px</div>
+
+                        <div class="chai-p-3">chai-border-solid</div>
+                        <div class="chai-p-3">border-style: solid</div>
+
+                        <div class="chai-p-3">chai-border-dashed</div>
+                        <div class="chai-p-3">border-style: dashed</div>
+
+                        <div class="chai-p-3">chai-border-dotted</div>
+                        <div class="chai-p-3">border-style: dotted</div>
+
+                        <div class="chai-p-3">chai-border-double</div>
+                        <div class="chai-p-3">border-style: double</div>
+
+                        <div class="chai-p-3">chai-border-none</div>
+                        <div class="chai-p-3">border-style: none</div>
+
+                        <div class="chai-p-3">chai-rounded-none</div>
+                        <div class="chai-p-3">border-radius: 0px</div>
+
+                        <div class="chai-p-3">chai-rounded-sm</div>
+                        <div class="chai-p-3">border-radius: 4px</div>
+
+                        <div class="chai-p-3">chai-rounded-md</div>
+                        <div class="chai-p-3">border-radius: 6px</div>
+
+                        <div class="chai-p-3">chai-rounded-lg</div>
+                        <div class="chai-p-3">border-radius: 8px</div>
+
+                        <div class="chai-p-3">chai-rounded-xl</div>
+                        <div class="chai-p-3">border-radius: 12px</div>
+
+                        <div class="chai-p-3">chai-rounded-2xl</div>
+                        <div class="chai-p-3">border-radius: 16px</div>
+
+                        <div class="chai-p-3">chai-rounded-3xl</div>
+                        <div class="chai-p-3">border-radius: 24px</div>
+
+                        <div class="chai-p-3">chai-rounded-4xl</div>
+                        <div class="chai-p-3">border-radius: 32px</div>
+
+                        <div class="chai-p-3">chai-rounded-full</div>
+                        <div class="chai-p-3">border-radius: 9999px</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Cursor
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
+
+                        <div class="chai-p-3">chai-cursor-pointer</div>
+                        <div class="chai-p-3">cursor: pointer</div>
+
+                        <div class="chai-p-3">chai-cursor-default</div>
+                        <div class="chai-p-3">cursor: default</div>
+
+                        <div class="chai-p-3">chai-cursor-not-allowed</div>
+                        <div class="chai-p-3">cursor: not-allowed</div>
+
+                        <div class="chai-p-3">chai-cursor-text</div>
+                        <div class="chai-p-3">cursor: text</div>
+
+                        <div class="chai-p-3">chai-cursor-move</div>
+                        <div class="chai-p-3">cursor: move</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Display
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
+
+                        <div class="chai-p-3">chai-block</div>
+                        <div class="chai-p-3">display: block</div>
+
+                        <div class="chai-p-3">chai-inline</div>
+                        <div class="chai-p-3">display: inline</div>
+
+                        <div class="chai-p-3">chai-inline-block</div>
+                        <div class="chai-p-3">display: inline-block</div>
+
+                        <div class="chai-p-3">chai-hidden</div>
+                        <div class="chai-p-3">display: none</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Flex & Grid
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
+
+                        <div class="chai-p-3">chai-flex</div>
+                        <div class="chai-p-3">display: flex</div>
+
+                        <div class="chai-p-3">chai-inline-flex</div>
+                        <div class="chai-p-3">display: inline-flex</div>
+
+                        <div class="chai-p-3">chai-grid</div>
+                        <div class="chai-p-3">display: grid</div>
+
+                        <div class="chai-p-3">chai-inline-grid</div>
+                        <div class="chai-p-3">display: inline-grid</div>
+
+                        <div class="chai-p-3">chai-grid-cols-{n}</div>
+                        <div class="chai-p-3">repeat(n, 1fr)</div>
+
+                        <div class="chai-p-3">chai-grid-rows-{n}</div>
+                        <div class="chai-p-3">repeat(n, 1fr)</div>
+
+                        <div class="chai-p-3">chai-flex-row</div>
+                        <div class="chai-p-3">flex-direction: row</div>
+
+                        <div class="chai-p-3">chai-flex-row-reverse</div>
+                        <div class="chai-p-3">flex-direction: row-reverse</div>
+
+                        <div class="chai-p-3">chai-flex-col</div>
+                        <div class="chai-p-3">flex-direction: column</div>
+
+                        <div class="chai-p-3">chai-flex-col-reverse</div>
+                        <div class="chai-p-3">
+                            flex-direction: column-reverse
+                        </div>
 
                         <div class="chai-p-3">chai-flex-wrap</div>
-                        <div class="chai-p-3">wrapping</div>
+                        <div class="chai-p-3">flex-wrap: wrap</div>
 
-                        <div class="chai-p-3">chai-items-*</div>
-                        <div class="chai-p-3">align-items</div>
+                        <div class="chai-p-3">chai-flex-nowrap</div>
+                        <div class="chai-p-3">flex-wrap: nowrap</div>
 
-                        <div class="chai-p-3">chai-justify-*</div>
-                        <div class="chai-p-3">justify-content</div>
+                        <div class="chai-p-3">chai-flex-wrap-reverse</div>
+                        <div class="chai-p-3">flex-wrap: wrap-reverse</div>
+
+                        <div class="chai-p-3">chai-items-start</div>
+                        <div class="chai-p-3">align-items: flex-start</div>
+
+                        <div class="chai-p-3">chai-items-center</div>
+                        <div class="chai-p-3">align-items: center</div>
+
+                        <div class="chai-p-3">chai-items-end</div>
+                        <div class="chai-p-3">align-items: flex-end</div>
+
+                        <div class="chai-p-3">chai-items-stretch</div>
+                        <div class="chai-p-3">align-items: stretch</div>
+
+                        <div class="chai-p-3">chai-items-baseline</div>
+                        <div class="chai-p-3">align-items: baseline</div>
+
+                        <div class="chai-p-3">chai-justify-start</div>
+                        <div class="chai-p-3">justify-content: flex-start</div>
+
+                        <div class="chai-p-3">chai-justify-center</div>
+                        <div class="chai-p-3">justify-content: center</div>
+
+                        <div class="chai-p-3">chai-justify-end</div>
+                        <div class="chai-p-3">justify-content: flex-end</div>
+
+                        <div class="chai-p-3">chai-justify-between</div>
+                        <div class="chai-p-3">
+                            justify-content: space-between
+                        </div>
+
+                        <div class="chai-p-3">chai-justify-around</div>
+                        <div class="chai-p-3">
+                            justify-content: space-around
+                        </div>
+
+                        <div class="chai-p-3">chai-justify-evenly</div>
+                        <div class="chai-p-3">
+                            justify-content: space-evenly
+                        </div>
+
+                        <div class="chai-p-3">chai-justify-items-start</div>
+                        <div class="chai-p-3">justify-items: start</div>
+
+                        <div class="chai-p-3">chai-justify-items-center</div>
+                        <div class="chai-p-3">justify-items: center</div>
+
+                        <div class="chai-p-3">chai-justify-items-end</div>
+                        <div class="chai-p-3">justify-items: end</div>
+
+                        <div class="chai-p-3">chai-justify-items-stretch</div>
+                        <div class="chai-p-3">justify-items: stretch</div>
+
+                        <div class="chai-p-3">chai-content-start</div>
+                        <div class="chai-p-3">align-content: start</div>
+
+                        <div class="chai-p-3">chai-content-center</div>
+                        <div class="chai-p-3">align-content: center</div>
+
+                        <div class="chai-p-3">chai-content-end</div>
+                        <div class="chai-p-3">align-content: end</div>
+
+                        <div class="chai-p-3">chai-content-between</div>
+                        <div class="chai-p-3">align-content: space-between</div>
+
+                        <div class="chai-p-3">chai-content-around</div>
+                        <div class="chai-p-3">align-content: space-around</div>
+
+                        <div class="chai-p-3">chai-content-evenly</div>
+                        <div class="chai-p-3">align-content: space-evenly</div>
+                    </div>
+                </div>
+
+                <div class="chai-flex chai-flex-col chai-gap-4">
+                    <h3
+                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
+                    >
+                        Gap
+                    </h3>
+
+                    <div
+                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
+                    >
+                        <div class="chai-p-3 chai-font-semibold">Class</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
 
                         <div class="chai-p-3">chai-gap-{val}</div>
                         <div class="chai-p-3">gap: {val * 4}px</div>
-
-                        <div class="chai-p-3">chai-grid-cols-{val}</div>
-                        <div class="chai-p-3">grid columns</div>
-
-                        <div class="chai-p-3">chai-grid-rows-{val}</div>
-                        <div class="chai-p-3">grid rows</div>
-                    </div>
-                </div>
-
-                <div class="chai-flex chai-flex-col chai-gap-4">
-                    <h3
-                        class="chai-text-xl chai-font-semibold chai-text-orange-500"
-                    >
-                        Borders
-                    </h3>
-
-                    <div
-                        class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
-                    >
-                        <div class="chai-p-3 chai-font-semibold">Class</div>
-                        <div class="chai-p-3 chai-font-semibold">CSS</div>
-
-                        <div class="chai-p-3">
-                            chai-border / chai-border-{val}
-                        </div>
-                        <div class="chai-p-3">border width</div>
-
-                        <div class="chai-p-3">chai-border-{color}-{shade}</div>
-                        <div class="chai-p-3">border color</div>
-
-                        <div class="chai-p-3">chai-border-[value]</div>
-                        <div class="chai-p-3">custom border</div>
-
-                        <div class="chai-p-3">chai-border-solid/dashed</div>
-                        <div class="chai-p-3">border style</div>
-
-                        <div class="chai-p-3">chai-rounded-*</div>
-                        <div class="chai-p-3">radius</div>
                     </div>
                 </div>
 
@@ -467,24 +830,64 @@
                         class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
                     >
                         <div class="chai-p-3 chai-font-semibold">Class</div>
-                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
 
-                        <div class="chai-p-3">chai-relative/absolute/fixed</div>
-                        <div class="chai-p-3">position</div>
+                        <div class="chai-p-3">chai-static</div>
+                        <div class="chai-p-3">position: static</div>
 
-                        <div class="chai-p-3">
-                            chai-top/right/bottom/left-{val}
-                        </div>
-                        <div class="chai-p-3">{val * 4}px</div>
+                        <div class="chai-p-3">chai-relative</div>
+                        <div class="chai-p-3">position: relative</div>
 
-                        <div class="chai-p-3">chai-top/right/...-[value]</div>
-                        <div class="chai-p-3">custom position</div>
+                        <div class="chai-p-3">chai-absolute</div>
+                        <div class="chai-p-3">position: absolute</div>
+
+                        <div class="chai-p-3">chai-fixed</div>
+                        <div class="chai-p-3">position: fixed</div>
+
+                        <div class="chai-p-3">chai-sticky</div>
+                        <div class="chai-p-3">position: sticky</div>
+
+                        <div class="chai-p-3">chai-top-{val}</div>
+                        <div class="chai-p-3">top: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-right-{val}</div>
+                        <div class="chai-p-3">right: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-bottom-{val}</div>
+                        <div class="chai-p-3">bottom: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-left-{val}</div>
+                        <div class="chai-p-3">left: {val * 4}px</div>
+
+                        <div class="chai-p-3">chai-top-[value]</div>
+                        <div class="chai-p-3">top: value</div>
+
+                        <div class="chai-p-3">chai-right-[value]</div>
+                        <div class="chai-p-3">right: value</div>
+
+                        <div class="chai-p-3">chai-bottom-[value]</div>
+                        <div class="chai-p-3">bottom: value</div>
+
+                        <div class="chai-p-3">chai-left-[value]</div>
+                        <div class="chai-p-3">left: value</div>
 
                         <div class="chai-p-3">chai-z-{val}</div>
-                        <div class="chai-p-3">z-index</div>
+                        <div class="chai-p-3">z-index: val</div>
 
                         <div class="chai-p-3">chai-z-[value]</div>
-                        <div class="chai-p-3">custom z</div>
+                        <div class="chai-p-3">z-index: value</div>
+
+                        <div class="chai-p-3">chai-top-0</div>
+                        <div class="chai-p-3">top: 0</div>
+
+                        <div class="chai-p-3">chai-right-0</div>
+                        <div class="chai-p-3">right: 0</div>
+
+                        <div class="chai-p-3">chai-bottom-0</div>
+                        <div class="chai-p-3">bottom: 0</div>
+
+                        <div class="chai-p-3">chai-left-0</div>
+                        <div class="chai-p-3">left: 0</div>
                     </div>
                 </div>
 
@@ -499,28 +902,161 @@
                         class="chai-grid chai-grid-cols-2 chai-bg-[#181818] chai-border chai-border-[#2a2a2a] chai-rounded-xl chai-text-sm"
                     >
                         <div class="chai-p-3 chai-font-semibold">Class</div>
-                        <div class="chai-p-3 chai-font-semibold">CSS</div>
+                        <div class="chai-p-3 chai-font-semibold">Effect</div>
 
-                        <div class="chai-p-3">chai-overflow-*</div>
-                        <div class="chai-p-3">overflow control</div>
+                        <div class="chai-p-3">chai-overflow-hidden</div>
+                        <div class="chai-p-3">overflow: hidden</div>
 
-                        <div class="chai-p-3">chai-object-cover/contain</div>
-                        <div class="chai-p-3">object-fit</div>
+                        <div class="chai-p-3">chai-overflow-auto</div>
+                        <div class="chai-p-3">overflow: auto</div>
+
+                        <div class="chai-p-3">chai-overflow-scroll</div>
+                        <div class="chai-p-3">overflow: scroll</div>
+
+                        <div class="chai-p-3">chai-overflow-x-hidden</div>
+                        <div class="chai-p-3">overflow-x: hidden</div>
+
+                        <div class="chai-p-3">chai-overflow-x-auto</div>
+                        <div class="chai-p-3">overflow-x: auto</div>
+
+                        <div class="chai-p-3">chai-overflow-x-scroll</div>
+                        <div class="chai-p-3">overflow-x: scroll</div>
+
+                        <div class="chai-p-3">chai-overflow-y-hidden</div>
+                        <div class="chai-p-3">overflow-y: hidden</div>
+
+                        <div class="chai-p-3">chai-overflow-y-auto</div>
+                        <div class="chai-p-3">overflow-y: auto</div>
+
+                        <div class="chai-p-3">chai-overflow-y-scroll</div>
+                        <div class="chai-p-3">overflow-y: scroll</div>
+
+                        <div class="chai-p-3">chai-object-cover</div>
+                        <div class="chai-p-3">object-fit: cover</div>
+
+                        <div class="chai-p-3">chai-object-contain</div>
+                        <div class="chai-p-3">object-fit: contain</div>
+
+                        <div class="chai-p-3">chai-object-fill</div>
+                        <div class="chai-p-3">object-fit: fill</div>
 
                         <div class="chai-p-3">chai-whitespace-nowrap</div>
-                        <div class="chai-p-3">white-space</div>
+                        <div class="chai-p-3">white-space: nowrap</div>
+
+                        <div class="chai-p-3">chai-whitespace-pre</div>
+                        <div class="chai-p-3">white-space: pre</div>
 
                         <div class="chai-p-3">chai-truncate</div>
-                        <div class="chai-p-3">ellipsis</div>
+                        <div class="chai-p-3">
+                            overflow: hidden;<br />text-overflow: ellipsis;<br />white-space:
+                            nowrap
+                        </div>
 
-                        <div class="chai-p-3">chai-box-border/content</div>
-                        <div class="chai-p-3">box-sizing</div>
+                        <div class="chai-p-3">chai-text-ellipsis</div>
+                        <div class="chai-p-3">text-overflow: ellipsis</div>
 
-                        <div class="chai-p-3">chai-opacity-{val}</div>
-                        <div class="chai-p-3">opacity</div>
+                        <div class="chai-p-3">chai-text-clip</div>
+                        <div class="chai-p-3">text-overflow: clip</div>
 
-                        <div class="chai-p-3">chai-cursor-*</div>
-                        <div class="chai-p-3">cursor</div>
+                        <div class="chai-p-3">chai-box-border</div>
+                        <div class="chai-p-3">box-sizing: border-box</div>
+
+                        <div class="chai-p-3">chai-box-content</div>
+                        <div class="chai-p-3">box-sizing: content-box</div>
+
+                        <div class="chai-p-3">chai-opacity-0</div>
+                        <div class="chai-p-3">opacity: 0</div>
+
+                        <div class="chai-p-3">chai-opacity-50</div>
+                        <div class="chai-p-3">opacity: 0.5</div>
+
+                        <div class="chai-p-3">chai-opacity-100</div>
+                        <div class="chai-p-3">opacity: 1</div>
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="chai-max-w-150 chai-mx-auto chai-my-20 chai-flex chai-flex-col chai-gap-12"
+            >
+                <div
+                    class="chai-text-center chai-flex chai-flex-col chai-gap-4"
+                >
+                    <h2 class="chai-text-4xl chai-font-bold">
+                        Extending AtomicChai
+                    </h2>
+
+                    <p
+                        class="chai-text-gray-400 chai-text-sm chai-max-w-100 chai-mx-auto"
+                    >
+                        Create your own utility classes and extend Atomic Chai
+                        to fit your needs.
+                    </p>
+                </div>
+
+                <div
+                    class="chai-flex chai-flex-col chai-gap-4 chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a]"
+                >
+                    <h3
+                        class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                    >
+                        Add custom classes
+                    </h3>
+
+                    <p class="chai-text-gray-400 chai-text-sm">
+                        Define your own class by providing a name and a style
+                        object.
+                    </p>
+
+                    <code
+                        class="chai-bg-black chai-p-4 chai-rounded-lg chai-w-full chai-inline-block chai-overflow-auto chai-text-sm"
+                    >
+                        AtomicChai.addClass("chai-my-class", { color: "red" });
+                    </code>
+                </div>
+
+                <div
+                    class="chai-flex chai-flex-col chai-gap-4 chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a]"
+                >
+                    <h3
+                        class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                    >
+                        Usage
+                    </h3>
+
+                    <p class="chai-text-gray-400 chai-text-sm">
+                        Once added, you can use your custom class anywhere in
+                        your HTML.
+                    </p>
+
+                    <code
+                        class="chai-bg-black chai-p-4 chai-rounded-lg chai-w-full chai-inline-block chai-overflow-auto chai-text-sm"
+                    >
+                        &lt;div class="chai-my-class"&gt;&lt;/div&gt;
+                    </code>
+                </div>
+
+                <div
+                    class="chai-flex chai-flex-col chai-gap-4 chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a]"
+                >
+                    <h3
+                        class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                    >
+                        Rules
+                    </h3>
+
+                    <div
+                        class="chai-flex chai-flex-col chai-gap-2 chai-text-sm chai-text-gray-400"
+                    >
+                        <div>
+                            • Class names must start with
+                            <span class="chai-text-orange-500">chai-</span>
+                        </div>
+                        <div>
+                            • Styles are written using CSS property syntax (e.g.
+                            "background-color": "red")
+                        </div>
+                        <div>• Works instantly without any build step</div>
                     </div>
                 </div>
             </section>
