@@ -8,10 +8,10 @@ The entire page is built **using AtomicChai itself**, showcasing its capabilitie
 
 ## 🔗 Links
 
-- GitHub Repository: https://github.com/sameerbhagtani/atomic-chai
-- NPM Package: https://www.npmjs.com/package/atomic-chai
-- YouTube Video (Build + Explanation): https://youtu.be/aMaFbl8eL7I
-- Live Landing Page: https://sameerbhagtani.github.io/atomic-chai-website
+- 📚 Docs & Landing Page: https://sameerbhagtani.github.io/atomic-chai-website
+- 💻 GitHub Repository: https://github.com/sameerbhagtani/atomic-chai
+- 📦 NPM Package: https://npmjs.com/package/atomic-chai
+- 🎥 YouTube (Build + Explanation): https://youtu.be/aMaFbl8eL7I
 
 ---
 

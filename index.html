@@ -5,8 +5,9 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta
             name="description"
-            content="AtomicChai - Tailwind-style utilities, but runtime. No build step, no config. Just include a script and style instantly."
+            content="A lightweight runtime CSS engine that applies utility classes directly in the browser. No build tools. No setup. Just drop a script and start styling."
         />
+        <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
         <title>AtomicChai</title>
     </head>
 
@@ -164,7 +165,7 @@
                         <h3
                             class="chai-text-lg chai-font-semibold chai-text-orange-500"
                         >
-                            Resets CSS by Default
+                            Resets browser default styles
                         </h3>
                         <p class="chai-text-gray-400 chai-text-sm">
                             AtomicChai includes a minimal reset so you start
@@ -178,7 +179,7 @@
                         <h3
                             class="chai-text-lg chai-font-semibold chai-text-orange-500"
                         >
-                            Dynamic Utilities & Color Palette
+                            Huge collection of static & dynamic utility classes
                         </h3>
                         <p class="chai-text-gray-400 chai-text-sm">
                             Generate styles on the fly with dynamic values and a
@@ -221,11 +222,26 @@
                         <h3
                             class="chai-text-lg chai-font-semibold chai-text-orange-500"
                         >
-                            Extend with AtomicChai.addClass()
+                            Extendable via AtomicChai.addClass() API
                         </h3>
                         <p class="chai-text-gray-400 chai-text-sm">
                             Add your own custom utilities at runtime using the
                             AtomicChai.addClass() API.
+                        </p>
+                    </div>
+
+                    <div
+                        class="chai-bg-[#181818] chai-p-6 chai-rounded-2xl chai-border chai-border-[#2a2a2a] chai-flex chai-flex-col chai-gap-2"
+                    >
+                        <h3
+                            class="chai-text-lg chai-font-semibold chai-text-orange-500"
+                        >
+                            Optimized with caching for performance
+                        </h3>
+                        <p class="chai-text-gray-400 chai-text-sm">
+                            Uses caching to avoid re-processing already parsed
+                            classes, ensuring fast and efficient style
+                            generation.
                         </p>
                     </div>
                 </div>
@@ -1082,9 +1098,12 @@
 
             <p>
                 Built with ☕ by
-                <span class="chai-text-orange-500 chai-font-medium">
+                <a
+                    href="https://sameerbhagtani.dev"
+                    class="chai-text-orange-500 chai-font-medium"
+                >
                     Sameer Bhagtani
-                </span>
+                </a>
             </p>
 
             <p class="chai-text-xs chai-opacity-50">
